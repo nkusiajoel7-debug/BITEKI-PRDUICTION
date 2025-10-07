@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BITEKI - Concours de Manga en RDC</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-paint-brush"></i>
+                    BITEKI
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#about">À propos</a></li>
+                    <li><a href="#how-it-works">Comment ça marche</a></li>
+                    <li><a href="#upload">Déposer un manga</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="auth-buttons">
+                    <a href="#" class="btn btn-outline" id="login-btn">Connexion</a>
+                    <a href="#" class="btn" id="register-btn">Inscription</a>
+                </div>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Concours de Manga BITEKI en RDC</h1>
+                <p>Montrez votre talent, partagez votre passion et gagnez des prix incroyables dans le premier concours de manga en République Démocratique du Congo.</p>
+                <div class="hero-buttons">
+                    <a href="#upload" class="btn">Participer maintenant</a>
+                    <a href="#about" class="btn btn-outline">En savoir plus</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>À propos de BITEKI</h2>
+                <p>Découvrez notre mission et notre passion pour la culture manga en RDC</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Faire rayonner les talents mangaka de la RDC</h3>
+                    <p>BITEKI est une plateforme dédiée à la promotion et au développement de la culture manga en République Démocratique du Congo. Nous croyons en la richesse des talents artistiques locaux et souhaitons leur offrir une vitrine internationale.</p>
+                    <p>Notre concours annuel permet aux artistes émergents et confirmés de présenter leurs œuvres, de recevoir des retours d'experts et de gagner des prix significatifs pour faire avancer leur carrière.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-trophy"></i>
+                            <div>
+                                <h4>Prix attractifs</h4>
+                                <p>Des récompenses substantielles pour les meilleurs mangakas.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-users"></i>
+                            <div>
+                                <h4>Jury d'experts</h4>
+                                <p>Des professionnels du manga pour évaluer et conseiller les participants.</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-globe"></i>
+                            <div>
+                                <h4>Visibilité internationale</h4>
+                                <p>Exposition de vos œuvres auprès d'un public mondial.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1074&q=80" alt="Artiste créant un manga">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>Comment participer</h2>
+                <p>Suivez ces étapes simples pour soumettre votre manga au concours</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Créez un compte</h3>
+                    <p>Inscrivez-vous gratuitement en utilisant votre compte Google ou en créant un compte BITEKI.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Préparez votre manga</h3>
+                    <p>Concevez votre œuvre selon les critères du concours et enregistrez-la au format PDF.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Téléchargez votre fichier</h3>
+                    <p>Utilisez notre interface intuitive pour déposer votre PDF et compléter les informations.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Soumettez et attendez</h3>
+                    <p>Validez votre participation et suivez l'évolution du concours sur votre tableau de bord.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section id="upload">
+        <div class="container">
+            <div class="section-title">
+                <h2>Déposer votre manga</h2>
+                <p>Soumettez votre œuvre au format PDF pour participer au concours</p>
+            </div>
+            <div class="upload-container">
+                <div class="upload-area" id="upload-area">
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <h3>Déposez votre fichier PDF ici</h3>
+                    <p>Glissez-déposez votre fichier ou cliquez pour parcourir</p>
+                    <input type="file" class="file-input" id="file-input" accept=".pdf">
+                    <a href="envoi.html"><button class="btn" id="browse-btn">Parcourir les fichiers</button></a>
+                </div>
+                <div class="upload-info">
+                    <h4>Informations importantes :</h4>
+                    <ul>
+                        <li>Le fichier doit être au format PDF</li>
+                        <li>Taille maximale : 20 MB</li>
+                        <li>Votre manga doit être original et inédit</li>
+                        <li>Respectez les thèmes et directives du concours</li>
+                        <li>Assurez-vous d'avoir tous les droits sur votre œuvre</li>
+                    </ul>
+                </div>
+                <div class="form-group" style="margin-top: 20px;">
+                    <label for="manga-title">Titre de votre manga</label>
+                    <input type="text" id="manga-title" placeholder="Entrez le titre de votre œuvre">
+                </div>
+                <div class="form-group">
+                    <label for="manga-description">Description</label>
+                    <input type="text" id="manga-description" placeholder="Décrivez brièvement votre manga">
+                </div>
+                <button class="btn" style="width: 100%; margin-top: 20px;" id="submit-btn"><a href="">Soumettre ma participation</a></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Login Modal -->
+    <div class="modal" id="login-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-title">
+                <h2>Connectez-vous à BITEKI</h2>
+                <p>Accédez à votre compte pour participer au concours</p>
+            </div>
+            <div class="login-options">
+                <button class="login-btn google-btn" id="google-login">
+                    <i class="fab fa-google"></i> Continuer avec Google
+                </button>
+                <button class="login-btn facebook-btn">
+                    <i class="fab fa-facebook-f"></i> Continuer avec Facebook
+                </button>
+                <button class="login-btn twitter-btn">
+                    <i class="fab fa-twitter"></i> Continuer avec Twitter
+                </button>
+            </div>
+            <div class="divider">
+                <span>Ou</span>
+            </div>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="email">Adresse email</label>
+                    <input type="email" id="email" placeholder="votre@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password" placeholder="Votre mot de passe" required>
+                </div>
+                <div class="form-options">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Se souvenir de moi</label>
+                    </div>
+                    <a href="#" class="forgot-password">Mot de passe oublié?</a>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Se connecter</button>
+            </form>
+            <p style="text-align: center; margin-top: 20px;">
+                Pas encore de compte? <a href="#" style="color: var(--primary); font-weight: 500;" id="switch-to-register">S'inscrire</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>BITEKI</h3>
+                    <p>La plateforme de référence pour les concours de manga en République Démocratique du Congo.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#about">À propos</a></li>
+                        <li><a href="#how-it-works">Comment ça marche</a></li>
+                        <li><a href="#upload">Déposer un manga</a></li>
+                        <li><a href="#">Règlement du concours</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Ressources</h3>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Mentions légales</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Kinshasa, RDC</li>
+                        <li><i class="fas fa-phone"></i> +243 820160466</li>
+                        <li><i class="fas fa-envelope"></i> contact@biteki.cd</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 BITEKI - Tous droits réservés</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // DOM Elements
+        const loginBtn = document.getElementById('login-btn');
+        const registerBtn = document.getElementById('register-btn');
+        const loginModal = document.getElementById('login-modal');
+        const closeModal = document.querySelector('.close-modal');
+        const googleLogin = document.getElementById('google-login');
+        const uploadArea = document.getElementById('upload-area');
+        const fileInput = document.getElementById('file-input');
+        const browseBtn = document.getElementById('browse-btn');
+        const submitBtn = document.getElementById('submit-btn');
+
+        // Open Login Modal
+        loginBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            loginModal.style.display = 'flex';
+        });
+
+        registerBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            loginModal.style.display = 'flex';
+        });
+
+        // Close Login Modal
+        closeModal.addEventListener('click', () => {
+            loginModal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === loginModal) {
+                loginModal.style.display = 'none';
+            }
+        });
+
+        // Google Login Simulation
+        googleLogin.addEventListener('click', () => {
+            alert('Connexion avec Google en cours...');
+            // Ici, vous intégreriez l'authentification Google réelle
+            setTimeout(() => {
+                alert('Connexion réussie!');
+                loginModal.style.display = 'none';
+            }, 1000);
+        });
+
+        // File Upload Functionality
+        browseBtn.addEventListener('click', () => {
+            fileInput.click();
+        });
+
+        uploadArea.addEventListener('click', () => {
+            fileInput.click();
+        });
+
+        uploadArea.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            uploadArea.style.borderColor = 'var(--primary)';
+            uploadArea.style.backgroundColor = 'rgba(255, 51, 102, 0.05)';
+        });
+
+        uploadArea.addEventListener('dragleave', () => {
+            uploadArea.style.borderColor = 'var(--gray)';
+            uploadArea.style.backgroundColor = 'transparent';
+        });
+
+        uploadArea.addEventListener('drop', (e) => {
+            e.preventDefault();
+            uploadArea.style.borderColor = 'var(--gray)';
+            uploadArea.style.backgroundColor = 'transparent';
+            
+            if (e.dataTransfer.files.length) {
+                handleFileSelection(e.dataTransfer.files[0]);
+            }
+        });
+
+        fileInput.addEventListener('change', () => {
+            if (fileInput.files.length) {
+                handleFileSelection(fileInput.files[0]);
+            }
+        });
+
+        function handleFileSelection(file) {
+            if (file.type === 'application/pdf') {
+                uploadArea.innerHTML = `
+                    <i class="fas fa-file-pdf" style="color: var(--primary);"></i>
+                    <h3>${file.name}</h3>
+                    <p>Fichier PDF sélectionné avec succès</p>
+                    <button class="btn btn-outline" id="change-file">Changer de fichier</button>
+                `;
+                
+                document.getElementById('change-file').addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    fileInput.click();
+                });
+            } else {
+                alert('Veuillez sélectionner un fichier PDF valide.');
+            }
+        }
+
+        // Submit Form
+        submitBtn.addEventListener('click', () => {
+            const title = document.getElementById('manga-title').value;
+            const description = document.getElementById('manga-description').value;
+            
+            if (!title || !description) {
+                alert('Veuillez remplir tous les champs obligatoires.');
+                return;
+            }
+            
+            if (!fileInput.files.length) {
+                alert('Veuillez sélectionner un fichier PDF.');
+                return;
+            }
+            
+            alert('Votre manga a été soumis avec succès! Bonne chance pour le concours.');
+            // Ici, vous enverriez les données au serveur
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

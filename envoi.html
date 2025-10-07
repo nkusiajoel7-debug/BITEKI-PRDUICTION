@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="envoi.css">
+    <link rel="stylesheet" href="envoi.js">
+    <title>Envoi de PDF par WhatsApp</title>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <i class="whatsapp-icon">📱</i>
+        </div>
+        <h1>Envoyez vos PDF par WhatsApp</h1>
+        <p>Sélectionnez votre fichier PDF et envoyez-le directement au +243 820160466</p>
+        
+        <div class="upload-area" id="uploadArea">
+            <div class="upload-icon">📄</div>
+            <p>Glissez-déposez votre fichier PDF ici ou <span style="color: #25D366; font-weight: 600;">cliquez pour parcourir</span></p>
+            <input type="file" id="fileInput" class="file-input" accept=".pdf">
+            <div class="file-info" id="fileInfo">Aucun fichier sélectionné</div>
+        </div>
+        
+        <button class="btn" id="sendButton" disabled>
+            <i class="whatsapp-icon">📱</i> Envoyer par WhatsApp
+        </button>
+        
+        <div class="success-message" id="successMessage">
+            Fichier prêt à être envoyé!
+        </div>
+        
+        <div class="error-message" id="errorMessage">
+            Veuillez sélectionner un fichier PDF valide.
+        </div>
+        
+        <div class="instructions">
+            <h3>Instructions :</h3>
+            <ol>
+                <li>Sélectionnez un fichier PDF en cliquant sur la zone ci-dessus</li>
+                <li>Vérifiez que votre fichier est correctement sélectionné</li>
+                <li>Cliquez sur "Envoyer par WhatsApp"</li>
+                <li>Votre application WhatsApp s'ouvrira avec le fichier attaché</li>
+                <li>Envoyez le message au numéro +243 820160466</li>
+            </ol>
+        </div>
+    </div>
+</body>
+</html>
